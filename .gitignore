@@ -1,0 +1,26 @@
+# Java
+*.class
+*.jar
+*.war
+target/
+
+# IntelliJ
+.idea/
+*.iml
+
+# React
+node_modules/
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
