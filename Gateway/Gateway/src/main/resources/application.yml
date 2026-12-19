@@ -1,0 +1,35 @@
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      # Gateway 5.x (starter-gateway-server-webflux) reads routes from this prefix;
+      # the old spring.cloud.gateway.routes key is ignored, which gives 404 for every request.
+      server:
+        webflux:
+          discovery:
+            locator:
+              enabled: false
+          routes:
+            # lb://<name> must match the Eureka app name, i.e. the service's
+            # spring.application.name in upper case (see http://localhost:8761).
+            - id: user-service
+              uri: lb://USERSERVICE
+              predicates:
+                - Path=/api/users/**
+            - id: activity-service
+              uri: lb://ACTIVITY-SERVICE
+              predicates:
+                - Path=/api/activities/**
+            - id: ai-service
+              uri: lb://AISERVICE
+              predicates:
+                - Path=/api/recommendations/**
+
+eureka:
+  client:
+    serviceUrl:
+      defaultZone: http://localhost:8761/eureka/
+
+server:
+  port: 8080
