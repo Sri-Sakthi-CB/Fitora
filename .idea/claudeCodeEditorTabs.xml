@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ClaudeCodeEditorTabs">
+    <option name="activeSessionId" value="973f5d18-05e5-4338-941f-3ba91844834b" />
+    <option name="openSessionIds">
+      <list>
+        <option value="7ca23cd6-cb49-4cb7-b2f4-5a063c5307b4" />
+        <option value="c488e22c-0511-4eb8-8a19-7f70aed7f739" />
+        <option value="581fd9d2-25a0-44ab-b329-b24b8d1690ff" />
+        <option value="973f5d18-05e5-4338-941f-3ba91844834b" />
+      </list>
+    </option>
+    <option name="sessionPaths">
+      <map>
+        <entry key="581fd9d2-25a0-44ab-b329-b24b8d1690ff" value="/sessions/abd6da82-f628-46b8-90c0-6b99e05c8029" />
+        <entry key="7ca23cd6-cb49-4cb7-b2f4-5a063c5307b4" value="/switch-account" />
+        <entry key="973f5d18-05e5-4338-941f-3ba91844834b" value="/sessions/abd6da82-f628-46b8-90c0-6b99e05c8029" />
+        <entry key="c488e22c-0511-4eb8-8a19-7f70aed7f739" value="/sessions/new" />
+      </map>
+    </option>
+    <option name="sessionTitles">
+      <map>
+        <entry key="581fd9d2-25a0-44ab-b329-b24b8d1690ff" value="why is this error I'm getting in ActivityServiceAp" />
+        <entry key="7ca23cd6-cb49-4cb7-b2f4-5a063c5307b4" value="Claude Code" />
+        <entry key="973f5d18-05e5-4338-941f-3ba91844834b" value="2026-12-10T11:47:12.774+05:30 INFO 29520 --- [acti" />
+        <entry key="c488e22c-0511-4eb8-8a19-7f70aed7f739" value="Claude Code" />
+      </map>
+    </option>
+  </component>
+</project>
